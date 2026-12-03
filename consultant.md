@@ -1,10 +1,18 @@
 # AI Process Consultant Assessment
 ## Client Delivery Operations — Process Discovery, Documentation & Improvement
 
-**Prepared for:** Consulting Firm  
-**Discovery Stakeholder:** Michael Reynolds, Managing Partner  
-**Scope:** Lead Intake through Project Delivery and Billing  
-**Document Type:** As-Is Process Analysis and Improvement Recommendations
+**Discovery stakeholder:** Michael Reynolds, Managing Partner  
+**Scope:** Lead intake through project delivery and billing  
+**Document status:** Initial As-Is analysis based on discovery call
+
+### Evidence and classification approach
+
+This document distinguishes four types of information:
+
+- **Confirmed fact:** Explicitly stated during the discovery call.
+- **Working assumption:** A reasonable interpretation that has not yet been validated.
+- **Unknown / clarification required:** Information not established during discovery.
+- **Recommendation:** A proposed improvement, not a description of the current process.
 
 ---
 
@@ -14,204 +22,203 @@
 
 ### Process Purpose
 
-The process manages the end-to-end client engagement lifecycle, from initial lead generation and discovery through proposal preparation, project delivery, client communication and billing.
+**Confirmed:** The firm manages a client engagement lifecycle covering lead generation, discovery, proposal preparation, project delivery, client communication and billing.
 
-The objective is to deliver consistent client outcomes while reducing administrative coordination, improving operational visibility and allowing consultants to focus more time on client value.
+**Confirmed business objective:** Michael wants a more standardized delivery process and less time spent coordinating and chasing information, allowing the team to focus more on client value.
 
-### Key Stakeholders and Responsibilities
+### Stakeholders and Responsibilities
 
-| Stakeholder | Current Responsibilities |
+| Stakeholder | Confirmed Responsibilities |
 |---|---|
-| Managing Partner — Michael Reynolds | Conducts discovery calls, prepares proposals, oversees engagements and may directly assign consultants to high-priority clients. |
-| Consultants | Participate in discovery, prepare proposals when required, execute project work and submit time entries for hourly engagements. |
-| Senior Consultants | Prepare proposals and deliver specialized consulting work. |
-| Project Manager (PM) | Creates project workspaces, establishes shared folders, assigns tasks and monitors project progress. |
-| Accounting Team | Generates invoices based on the engagement's billing model and submitted time entries. |
-| Clients | Share requirements, review proposals, sign agreements and participate in project updates. |
+| Managing Partner — Michael Reynolds | Conducts discovery calls, usually prepares proposals and sometimes directly assigns consultants to high-priority clients. |
+| Consultants | Conduct discovery calls, may prepare proposals, execute project work and submit time entries for hourly engagements. |
+| Senior Consultants | May prepare proposals and deliver consulting work. |
+| Project Manager (PM) | Creates Asana projects and shared folders; usually assigns tasks based on consultant availability and expertise. |
+| Accounting Team | Generates invoices for hourly engagements based on submitted time entries. |
+| Clients | Provide requirements, review proposals, sign agreements and participate in project updates. |
+
+**Unknown:** Final decision authority, approval responsibilities and detailed handoffs between several of these roles have not been established.
 
 ### Systems and Tools
 
-| System / Tool | Current Purpose | Observation |
+| System / Tool | Confirmed Current Use | Known Limitation |
 |---|---|---|
-| HubSpot | Lead and prospect management | Not consistently used for every lead. |
-| Asana | Project creation, task assignment and progress tracking | Primary project-tracking tool for most engagements. |
-| Google Drive | Shared project documentation | Used alongside other storage locations. |
-| Slack | Internal communication and some project updates | Creates another location for project information. |
-| Email | Proposals, client communication and internal coordination | Information may remain outside project systems. |
-| Spreadsheets | Resource capacity tracking | Resource planning is largely manual. |
-| Time-tracking system | Consultant time entry | Specific platform not identified. |
-| Accounting / invoicing system | Invoice generation | Specific platform not identified. |
+| HubSpot | Lead management | Some leads, especially referrals, are not recorded. |
+| Asana | Project creation and task/progress tracking | Used for most projects, but not all updates are maintained there. |
+| Google Drive | Shared project folders and documents | Documentation is distributed across multiple locations. |
+| Slack | Internal communication and some project updates | Some updates remain outside Asana. |
+| Email | Proposals and communication | Can contribute to fragmented information. |
+| Spreadsheets | Resource capacity tracking | No formal resource planning system exists. |
+| Time-tracking system | Consultant time entries for hourly projects | Specific platform is unknown. |
+| Accounting / invoicing system | Invoice generation | Specific platform is unknown. |
 
-### Major Process Stages
+### Confirmed Process Stages
 
 1. Lead Intake
-2. Discovery and Qualification
+2. Discovery
 3. Proposal Preparation
-4. Proposal Review and Approval
-5. Agreement and Kickoff
+4. Proposal Review and Revision
+5. Agreement Signing and Kickoff Scheduling
 6. Project Setup
 7. Resource Allocation
-8. Project Execution and Tracking
+8. Project Execution and Progress Tracking
 9. Client Communication
 10. Billing and Invoicing
 
-### Process Inputs and Outputs
+### Confirmed Inputs and Outputs
 
-| Stage | Key Inputs | Expected Outputs |
+| Stage | Confirmed Inputs | Confirmed Output / Activity |
 |---|---|---|
-| Lead Intake | Referrals, LinkedIn enquiries and website leads | New prospect or lead record |
-| Discovery | Prospect requirements and business context | Understanding of needs and potential fit |
-| Proposal Preparation | Discovery findings and service requirements | Client proposal |
-| Proposal Review | Submitted proposal and client feedback | Accepted proposal or revised proposal |
-| Agreement and Kickoff | Accepted proposal and signed agreement | Confirmed engagement and kickoff |
-| Project Setup | Agreement and engagement details | Asana project and shared folders |
-| Resource Allocation | Consultant expertise and availability | Assigned project resources |
-| Project Execution | Assigned tasks and project requirements | Completed work and progress updates |
-| Client Communication | Progress information and deliverables | Client status updates |
-| Billing | Fee structure and, for hourly work, time entries | Client invoice |
+| Lead Intake | Referrals, LinkedIn and website leads | Prospective client enquiry |
+| Discovery | Initial client conversation | Assessment of potential fit |
+| Proposal Preparation | Client requirements | Proposal |
+| Proposal Review | Proposal and client feedback | Revised proposal or client acceptance |
+| Agreement | Accepted proposal | Signed agreement and kickoff scheduling |
+| Project Setup | Engagement information | Asana project and shared folders |
+| Resource Allocation | Consultant availability and expertise | Consultant/task assignments |
+| Execution | Assigned project work | Project work and progress updates |
+| Client Communication | Project progress | Weekly meetings, written reports or quick calls |
+| Billing | Fixed-fee terms or hourly time entries | Invoice generation |
 
-### Key Decision Points
+### Confirmed Decision Points
 
-| Decision | Current Understanding |
+| Decision | Confirmed Process |
 |---|---|
-| Is the prospect a suitable client? | If considered a fit, the process moves to proposal preparation. |
-| Does the client accept the proposal? | The client may accept or request revisions. |
-| Is project setup complete? | Setup is intended to be completed before work begins, although urgent engagements may start earlier. |
-| Who should be assigned to the project? | PM generally assigns based on expertise and availability; Michael may intervene for high-priority clients. |
-| Which billing process applies? | Fixed-fee projects are generally invoiced monthly; hourly projects depend on submitted time entries. |
+| Client fit | If the opportunity is considered a fit, a proposal is prepared. |
+| Proposal revisions | Clients may request revisions before acceptance. |
+| Project setup | Setup is intended to happen before work begins, but urgent engagements may start earlier. |
+| Resource assignment | PM generally assigns based on availability and expertise. Michael sometimes assigns directly for high-priority clients. |
+| Billing model | Fixed-fee projects are generally invoiced monthly; hourly projects require consultant time entries before accounting generates invoices. |
 
 ---
 
-## 1.2 Information Gaps
+## 1.2 Information Gaps and Unvalidated Assumptions
 
-The discovery call established the broad workflow but did not define all operational rules, ownership and exception-handling procedures.
+### A. Unknown Information Requiring Discovery
 
-### Missing Information
-
-| Area | Information Required |
+| Area | Information Not Established |
 |---|---|
-| Lead Management | Lead qualification criteria, follow-up process, lead ownership and mandatory HubSpot fields. |
-| Proposal Management | Standard proposal structure, pricing rules, discount approvals and proposal review authority. |
+| Lead Management | Qualification criteria, lead ownership, mandatory CRM fields and unsuccessful-lead follow-up. |
+| Proposal Management | Standard template requirements, pricing rules, discounts and approval authority. |
 | Agreement | Contract preparation, review and approval responsibilities. |
 | Project Initiation | Mandatory setup activities, readiness criteria and authorization for urgent starts. |
-| Resource Planning | Capacity calculation, workload limits, prioritization rules and escalation process. |
-| Project Delivery | Project phases, milestones, quality checks and completion criteria. |
-| Client Communication | Reporting standards, communication frequency and responsibility for client updates. |
-| Billing | Time-entry approval, submission deadlines, invoice validation and late-entry escalation. |
+| Resource Planning | Capacity calculation, workload limits, prioritization and escalation rules. |
+| Project Delivery | Milestones, quality checks, project phases and completion criteria. |
+| Client Communication | Reporting ownership, communication frequency and required formats. |
+| Billing | Time-entry approval, deadlines, invoice validation and late-entry escalation. |
 | Project Closure | Final deliverable acceptance, client sign-off and closure documentation. |
 
-### Unclear Ownership and Responsibilities
+### B. Working Assumptions — Not Yet Validated
 
-- Who is accountable for ensuring every lead is recorded in HubSpot?
-- Who owns follow-up when a prospect does not respond?
-- Who approves proposals, pricing exceptions and discounts?
-- Who has final authority over consultant assignments?
-- Who ensures project documentation and progress updates are maintained consistently?
-- Who follows up on missing or late time entries?
-- Who confirms that project deliverables are accepted and the engagement is formally closed?
+These assumptions may help structure the future process design but must not be treated as confirmed business rules.
 
-### Assumptions Requiring Validation
+| ID | Working Assumption | Why It Needs Validation |
+|---|---|---|
+| A1 | HubSpot is intended to be the central lead-management system. | Some leads are currently not recorded. |
+| A2 | A signed agreement is normally required before project work begins. | The discovery call describes agreement signing before kickoff, but urgent-start authorization is unclear. |
+| A3 | Asana is intended to be the primary project-tracking system. | Most projects use Asana, but updates also occur through Slack and email. |
+| A4 | PM is accountable for overall project setup and readiness. | PM creates projects and folders, but final readiness ownership is unconfirmed. |
+| A5 | Accounting is accountable for the complete billing process. | Accounting generates invoices, but time-entry validation and approval ownership are unknown. |
+| A6 | Project completion requires formal client acceptance. | No formal closure or sign-off procedure was described. |
 
-| Working Assumption | Validation Required |
-|---|---|
-| HubSpot is intended to be the central lead-management system. | Confirm whether every lead must be recorded. |
-| A signed agreement is normally required before project initiation. | Confirm whether exceptions are formally authorized. |
-| Asana is intended to be the primary project-tracking system. | Confirm whether all task and progress updates should be maintained there. |
-| PM owns project setup and coordination. | Confirm the boundaries of PM and consultant responsibilities. |
-| Accounting owns invoice generation. | Confirm who validates fees, time entries and invoice accuracy. |
-| Project completion requires client acceptance. | Confirm whether a formal sign-off and closure process exists. |
+### C. Unclear Ownership
+
+The following responsibilities require explicit confirmation:
+
+- Accountability for complete lead registration and follow-up.
+- Proposal approval and commercial exception authorization.
+- Final authority for consultant assignments.
+- Ownership of project documentation and progress updates.
+- Responsibility for chasing missing time entries.
+- Ownership of project closure and client acceptance.
 
 ---
 
 ## 1.3 Follow-Up Questions
 
-The following questions are intended for the next stakeholder sessions with Michael, PMs, consultants and accounting.
-
 | No. | Question | Purpose |
 |---:|---|---|
 | 1 | What criteria determine whether a lead is a suitable client? | Define qualification rules. |
-| 2 | Who is responsible for recording leads and ensuring follow-up in HubSpot? | Establish lead ownership. |
-| 3 | Is there an approved proposal template and a formal review process? | Standardize proposal preparation. |
-| 4 | Who can approve pricing, discounts and commercial exceptions? | Clarify commercial authority. |
-| 5 | What activities must be completed before a project can officially start? | Define project readiness. |
-| 6 | Who can authorize work to begin before project setup is complete? | Define urgent-start exceptions. |
-| 7 | How are consultant availability, expertise and workload assessed? | Understand resource allocation rules. |
-| 8 | Who has final authority over resource assignments and priority conflicts? | Clarify assignment ownership. |
+| 2 | Who owns lead registration and follow-up in HubSpot? | Establish accountability. |
+| 3 | Is there an approved proposal template and formal review process? | Standardize proposals. |
+| 4 | Who approves pricing, discounts and commercial exceptions? | Clarify authority. |
+| 5 | What activities must be completed before a project officially starts? | Define readiness. |
+| 6 | Who can authorize work before project setup is complete? | Define urgent-start exceptions. |
+| 7 | How are consultant availability, expertise and workload assessed? | Understand resource planning. |
+| 8 | Who has final authority over resource assignments? | Clarify assignment ownership. |
 | 9 | What project information must consultants update, and how frequently? | Define tracking standards. |
-| 10 | Where should project documents and decisions be stored? | Establish a reliable source of truth. |
+| 10 | Where should project documents and decisions be stored? | Establish a source of truth. |
 | 11 | Who reviews and approves consultant time entries? | Clarify billing controls. |
-| 12 | What happens when time entries are submitted late or are incomplete? | Define billing exception handling. |
-| 13 | What constitutes project completion, and is client sign-off mandatory? | Define closure requirements. |
+| 12 | What happens when time entries are late or incomplete? | Define exception handling. |
+| 13 | What constitutes project completion, and is client sign-off mandatory? | Define closure. |
 | 14 | Which operational KPIs are currently monitored? | Establish performance baselines. |
 
-**Task 1 Finding:** The firm has an established end-to-end client engagement lifecycle, but execution depends heavily on individual working practices. Ownership, documentation, resource planning, project tracking and billing procedures require further standardization.
+**Task 1 Finding:** The broad lifecycle and several operational variations are confirmed. Detailed business rules, approval authority and ownership remain unresolved and should be validated before finalizing the As-Is process.
 
 ---
 
 # Task 2: Process Documentation
 
-## 2.1 End-to-End Workflow Diagram
+## 2.1 As-Is Workflow Diagram
 
-The following diagram represents the current As-Is process based on the discovery call. Undefined activities and known exceptions are explicitly identified rather than assumed.
+**Diagram basis:** Only activities and variations explicitly described during discovery are represented as current-state facts. Undefined outcomes are labelled accordingly.
 
 ```mermaid
 flowchart TD
     A([Lead Received]) --> B[Referral, LinkedIn or Website]
-    B --> C{Logged in HubSpot?}
+    B --> C{Recorded in HubSpot?}
     C -->|Yes| D[Discovery Call]
-    C -->|No - sometimes missed| D
+    C -->|No - sometimes not recorded| D
 
-    D --> E[Michael or Consultant Conducts Discovery]
-    E --> F{Potential Client Fit?}
+    D[Michael or Consultant Conducts Discovery] --> E{Considered a Good Fit?}
 
-    F -->|No| G[Lead Outcome / Follow-up Undefined]
-    F -->|Yes| H[Prepare Proposal]
+    E -->|Yes| F[Prepare Proposal]
+    E -->|No| G[Unsuccessful Lead Process Unknown]
 
-    H --> I[Michael or Senior Consultant]
-    I --> J[Send Proposal to Client]
-    J --> K{Client Requests Revisions?}
+    F --> H[Usually Michael; Sometimes Senior Consultant]
+    H --> I[Send Proposal to Client]
+    I --> J{Revision Requested?}
 
-    K -->|Yes| H
-    K -->|No| L{Proposal Accepted?}
+    J -->|Yes| F
+    J -->|No| K{Accepted?}
 
-    L -->|No| M[Rejection / Follow-up Process Undefined]
-    L -->|Yes| N[Client Signs Agreement]
+    K -->|Yes| L[Client Signs Agreement]
+    K -->|No| M[Rejection / Follow-up Process Unknown]
 
-    N --> O[Schedule Kickoff]
-    O --> P[PM Creates Asana Project and Shared Folders]
-    P --> Q{Setup Complete Before Work Starts?}
+    L --> N[Kickoff Scheduled]
+    N --> O[PM Creates Asana Project and Shared Folders]
+    O --> P{Setup Complete Before Work?}
 
-    Q -->|Yes| R[Resource Allocation]
-    Q -->|No - urgent requirement| S[Consultant May Start Early]
-    S --> R
+    P -->|Yes| Q[Resource Allocation]
+    P -->|No - urgent exception| R[Consultant May Start Before Setup Completes]
+    R --> Q
 
-    R --> T{High-Priority Client?}
-    T -->|Yes| U[Michael May Assign Directly]
-    T -->|No| V[PM Assigns Based on Expertise and Availability]
+    Q --> S{High-Priority Client?}
+    S -->|Yes| T[Michael May Assign Directly]
+    S -->|No| U[PM Assigns Based on Availability and Expertise]
 
-    U --> W[Project Execution]
-    V --> W
+    T --> V[Project Execution]
+    U --> V
 
-    W --> X[Track Tasks and Progress]
-    X --> Y[Primarily Asana; Some Updates via Slack or Email]
-    Y --> Z[Client Updates]
+    V --> W[Progress and Task Updates]
+    W --> X[Primarily Asana; Sometimes Slack or Email]
+    X --> Y[Client Updates]
+    Y --> Z[Weekly Meeting, Written Report or Quick Call]
 
-    Z --> AA[Weekly Meeting, Written Report or Quick Call]
-    AA --> AB{Billing Model?}
+    Z --> AA{Billing Model?}
+    AA -->|Fixed Fee| AB[Generally Monthly Invoicing]
+    AA -->|Hourly| AC[Consultant Submits Time Entries]
 
-    AB -->|Fixed Fee| AC[Monthly Invoice]
-    AB -->|Hourly| AD[Consultant Submits Time Entries]
+    AC --> AD{Time Entries Submitted?}
+    AD -->|Late| AE[Billing Delayed]
+    AE --> AC
+    AD -->|Submitted| AF[Accounting Generates Invoice]
 
-    AD --> AE{Time Entries Submitted on Time?}
-    AE -->|No| AF[Billing Delayed]
-    AF --> AD
-    AE -->|Yes| AG[Accounting Generates Invoice]
-
-    AC --> AH([Invoice Issued])
-    AG --> AH
+    AB --> AG([Invoice])
+    AF --> AG
 ```
 
-**Diagram limitations:** The discovery call did not establish the processes for rejected leads, unaccepted proposals, formal project closure or final client sign-off. These are shown as undefined rather than inferred.
+**Clarification:** The diagram does not establish a formal project closure stage because the discovery call did not describe one. It also does not assume that every proposal rejection or unsuccessful lead follows a particular outcome.
 
 ---
 
@@ -223,239 +230,236 @@ flowchart TD
 |---|---|
 | Process Name | Client Engagement and Project Delivery |
 | Objective | Manage the client lifecycle from lead intake through delivery and billing. |
-| Start Point | A prospective client is received through a referral, LinkedIn or website. |
-| End Point | Invoice is generated and issued. |
-| Primary Systems | HubSpot, Asana, Google Drive, Slack, email and spreadsheets. |
-| Main Operational Concern | Inconsistent practices, fragmented information and manual coordination. |
+| Start Point | Prospective client enquiry. |
+| End Point | Invoice generation and issuance. |
+| Confirmed Systems | HubSpot, Asana, Google Drive, Slack, email and spreadsheets. |
+| Key Operational Concern | Inconsistent practices, fragmented information and manual coordination. |
 
-### Process Steps and Responsibilities
+### Confirmed Process Steps and Responsibilities
 
-| Stage | Key Activities | Responsible Party | Systems / Tools |
+| Stage | Confirmed Activity | Confirmed Responsible Party | Systems / Tools |
 |---|---|---|---|
-| 1. Lead Intake | Receive prospect enquiries and record lead information. | Michael / Consultant | HubSpot, email |
-| 2. Discovery | Conduct initial call and understand client requirements and potential fit. | Michael / Consultant | Calls, notes |
-| 3. Proposal Preparation | Prepare proposal based on client requirements. | Michael / Senior Consultant | Proposal documents, email |
-| 4. Proposal Review | Send proposal, receive feedback and revise where required. | Michael / Consultant | Email |
-| 5. Agreement | Obtain acceptance and signed agreement; schedule kickoff. | Michael / Consultant / Client | Agreement documents, email |
-| 6. Project Setup | Create Asana project and establish shared folders. | PM | Asana, Google Drive |
-| 7. Resource Allocation | Assign consultants based on expertise and availability. | PM / Michael | Spreadsheet, Asana |
-| 8. Project Execution | Complete assigned work and update progress. | Consultants | Asana, Slack, email |
-| 9. Client Communication | Provide progress updates through meetings, written reports or calls. | Ownership to confirm | Meetings, email, calls |
-| 10. Billing | Generate invoices based on fixed-fee or hourly engagement terms. | Accounting / Consultants | Time-tracking and accounting systems |
+| 1. Lead Intake | Receive enquiries from referrals, LinkedIn and website. | Michael / Consultant involvement; exact ownership unclear | HubSpot, email |
+| 2. Discovery | Conduct initial call and assess potential fit. | Michael / Consultant | Calls, notes |
+| 3. Proposal Preparation | Prepare proposal based on client requirements. | Usually Michael; sometimes Senior Consultants | Proposal documents, email |
+| 4. Proposal Review | Send proposal and revise if requested. | Proposal preparer; exact ownership varies | Email |
+| 5. Agreement | Obtain client signature and schedule kickoff. | Client and firm representatives; detailed ownership unclear | Agreement documents, email |
+| 6. Project Setup | Create Asana project and shared folders. | PM | Asana, Google Drive |
+| 7. Resource Allocation | Assign based on expertise and availability. | Usually PM; Michael may directly assign for priority clients | Spreadsheets, Asana |
+| 8. Project Execution | Execute assigned work and update progress. | Consultants | Asana, Slack, email |
+| 9. Client Communication | Provide updates through meetings, written reports or calls. | Specific owner not established | Meetings, email, calls |
+| 10. Billing | Generate invoices based on engagement billing model. | Accounting generates hourly invoices; other billing ownership needs confirmation | Time-tracking and accounting systems |
 
-### Decision Points and Business Rules
+### Confirmed Exceptions and Variations
 
-| Decision Point | Current Understanding | Clarification Required |
+| Area | Confirmed Variation | Operational Implication |
 |---|---|---|
-| Client Qualification | Proposal preparation proceeds if the prospect is considered a good fit. | What criteria define a qualified lead? |
-| Proposal Acceptance | Client may accept or request revisions. | What happens when a proposal is rejected or receives no response? |
-| Project Readiness | Setup is intended to be complete before work begins. | Is there a mandatory readiness checklist or approval? |
-| Resource Assignment | PM generally assigns based on availability and expertise; Michael may intervene for priority clients. | Who has final assignment authority? |
-| Billing Model | Fixed-fee projects are generally invoiced monthly; hourly projects depend on time entries. | Are there additional billing milestones or approval requirements? |
+| Lead Registration | Some leads are not entered into HubSpot. | Incomplete lead visibility. |
+| Proposal Preparation | Different consultants use their own approaches. | Inconsistent preparation practices. |
+| Project Initiation | Consultants may start before setup is complete due to urgency. | Risk of incomplete setup. |
+| Resource Allocation | Michael may assign resources directly for priority clients. | Different assignment routes. |
+| Progress Tracking | Updates may be recorded in Asana, Slack or email. | Fragmented progress information. |
+| Client Communication | Format varies by client. | Different reporting practices. |
+| Hourly Billing | Late time entries delay invoicing. | Billing delays. |
 
-### Known Exceptions and Process Variations
+### Proposed Controls — Recommendations, Not Current-State Facts
 
-| Area | Observed Variation | Potential Impact |
-|---|---|---|
-| Lead Registration | Some leads, especially referrals, are not entered into HubSpot. | Incomplete pipeline visibility and missed follow-ups. |
-| Proposal Preparation | Michael and senior consultants use individual approaches. | Inconsistent quality and duplicated effort. |
-| Project Initiation | Consultants may start before setup is complete due to urgency. | Missing documentation and unclear responsibilities. |
-| Resource Allocation | Michael sometimes assigns resources directly. | Potential resource conflicts and unclear authority. |
-| Progress Tracking | Updates may be recorded in Asana, Slack or email. | Fragmented project visibility. |
-| Client Communication | Reporting format varies by client. | Inconsistent communication and additional coordination. |
-| Hourly Billing | Late time entries delay invoice generation. | Delayed billing and additional follow-up effort. |
+The following controls are proposed for future consideration:
 
-### Assumptions and Items Requiring Validation
-
-| Assumption | Validation Needed |
-|---|---|
-| HubSpot is intended as the central lead-management system. | Confirm whether all leads must be recorded. |
-| A signed agreement is required before normal project initiation. | Confirm whether exceptions are formally authorized. |
-| Asana is intended as the primary project-tracking system. | Confirm whether all project updates must be maintained there. |
-| PM owns project setup. | Confirm responsibilities and handoffs with consultants. |
-| Accounting owns invoice generation. | Confirm who validates time entries, fees and invoice accuracy. |
-| Project completion includes formal client sign-off. | Confirm whether a closure checklist or acceptance process exists. |
+- Mandatory lead registration and ownership in HubSpot.
+- Approved proposal templates and commercial approval rules.
+- Project readiness checklist before work starts.
+- Documented authorization for urgent project starts.
+- Defined Asana update and documentation standards.
+- Centralized resource planning and assignment authority.
+- Agreed client communication plans.
+- Time-entry deadlines and escalation rules.
+- Formal project closure and client acceptance checklist.
 
 ### Documentation Limitations
 
-The discovery call provides a high-level view of the workflow but does not establish all operational rules. Further discovery is required to document:
+The current-state process remains incomplete in the following areas:
 
-- Lead qualification, ownership and unsuccessful-lead follow-up.
-- Proposal approval, pricing and discount authorization.
-- Contract review and approval responsibilities.
-- Mandatory project setup and readiness requirements.
-- Resource capacity rules and assignment escalation.
-- Project quality checks, milestones and completion criteria.
-- Client reporting ownership and communication standards.
-- Time-entry approval, billing validation and invoice exceptions.
-- Project closure, final deliverables and client acceptance.
+- Lead rejection and follow-up.
+- Proposal rejection and inactivity.
+- Contract approval and commercial governance.
+- Project readiness and urgent-start authorization.
+- Resource allocation escalation.
+- Delivery quality assurance and milestones.
+- Billing validation and time-entry approval.
+- Final deliverable acceptance and project closure.
 
-**Task 2 Finding:** This is an initial As-Is process map, not a finalized standard operating procedure. The workflow should be validated with the relevant process owners before implementation or automation.
+**Task 2 Finding:** This is an initial As-Is workflow based on confirmed discovery information. Proposed controls are deliberately separated from current-state activities so that recommendations are not mistaken for existing procedures.
 
 ---
 
 # Task 3: Process Improvement and AI Opportunities
 
-## 3.1 Operational Challenges, Risks and Inefficiencies
+## 3.1 Confirmed Challenges and Their Potential Impact
 
-The primary challenge is not the absence of tools, but the lack of consistent processes, ownership and information flow across existing tools.
+The challenges below were explicitly identified or described during discovery. The impacts are operational implications, not measured outcomes.
 
-| Area | Current Challenge | Operational Risk / Impact |
+| Area | Confirmed Challenge | Potential Impact |
 |---|---|---|
-| Lead Management | Some leads are not recorded in HubSpot. | Lost follow-ups and incomplete pipeline visibility. |
-| Proposal Management | Consultants follow different approaches. | Inconsistent quality and longer preparation time. |
-| Project Initiation | Work sometimes starts before project setup is complete. | Missing documentation and delivery risks. |
-| Resource Planning | Capacity is tracked manually in spreadsheets. | Resource conflicts and uneven workloads. |
-| Project Tracking | Updates are spread across Asana, Slack and email. | No single reliable view of project progress. |
-| Client Communication | Reporting formats vary by engagement. | Inconsistent client experience and manual coordination. |
-| Billing | Late time entries delay invoice generation. | Delayed billing and additional administrative effort. |
-| Process Governance | Standard procedures and responsibilities are not clearly defined. | Dependence on individuals and difficulty scaling operations. |
+| Lead Management | Some leads are not recorded in HubSpot. | Missed follow-ups and incomplete pipeline visibility. |
+| Proposal Management | Individual proposal preparation approaches. | Inconsistent quality and duplicated effort. |
+| Project Initiation | Work sometimes begins before setup is complete. | Missing documentation and delivery risks. |
+| Resource Planning | Capacity is tracked manually in spreadsheets; no formal planning system exists. | Resource conflicts and uneven workloads. |
+| Project Tracking | Updates are spread across Asana, Slack and email. | Fragmented project visibility. |
+| Client Communication | Reporting format varies by engagement. | Inconsistent client experience. |
+| Billing | Late hourly time entries delay invoice generation. | Delayed invoicing and manual follow-up. |
+| Process Governance | The firm struggles to maintain consistent practices as it scales. | Greater dependency on individual working styles. |
 
 ---
 
 ## 3.2 Prioritized Process Improvement Recommendations
 
-Recommendations are prioritized based on operational impact, implementation practicality and their ability to establish a foundation for automation.
+These are proposed future-state improvements, not confirmed existing practices.
 
 | Priority | Recommendation | Proposed Improvement | Expected Benefit |
 |---|---|---|---|
-| 1 — High | Standardize End-to-End Workflow | Define process stages, handoffs, ownership and mandatory activities from lead intake through billing. | Consistent execution and reduced individual dependency. |
-| 2 — High | Centralize Lead Management | Make HubSpot the standard location for lead records, discovery outcomes and follow-up activities. | Better pipeline visibility and fewer missed opportunities. |
-| 3 — High | Standardize Proposal Templates | Create approved templates covering scope, deliverables, pricing, timelines and assumptions. Define approval authority. | Faster preparation and consistent proposals. |
-| 4 — High | Introduce Project Readiness Checklist | Confirm agreement status, project workspace, ownership and essential information before work starts. Define an urgent-start exception process. | Fewer incomplete handoffs and reduced delivery risk. |
-| 5 — High | Establish a Single Source of Truth | Define Asana as the primary location for project tasks, owners, deadlines and progress updates. | Improved visibility and reduced information fragmentation. |
+| 1 — High | Standardize End-to-End Workflow | Define stages, ownership, handoffs and mandatory activities from lead intake through billing. | Consistent execution and reduced individual dependency. |
+| 2 — High | Centralize Lead Management | Establish HubSpot as the standard location for lead records, discovery outcomes and follow-ups. | Better pipeline visibility and fewer missed opportunities. |
+| 3 — High | Standardize Proposal Templates | Create approved templates for scope, deliverables, pricing, timelines and assumptions; define approval authority. | Faster preparation and consistent proposals. |
+| 4 — High | Introduce Project Readiness Checklist | Confirm agreement status, workspace, ownership and essential information before work starts; define urgent-start exceptions. | Fewer incomplete handoffs and reduced delivery risk. |
+| 5 — High | Establish a Single Source of Truth | Define Asana as the primary location for project tasks, owners, deadlines and progress updates. | Improved visibility and reduced fragmentation. |
 | 6 — Medium | Improve Resource Planning | Create a centralized resource view covering availability, skills and project commitments. | Better workload balancing and assignment decisions. |
-| 7 — Medium | Standardize Client Communication | Agree on communication frequency, reporting format and responsible owner at project kickoff. | More predictable client experience. |
-| 8 — Medium | Strengthen Time Entry and Billing Discipline | Define time-entry deadlines, approval responsibilities and reminders for hourly engagements. | Fewer billing delays and less manual follow-up. |
-| 9 — Medium | Define Project Closure Standards | Introduce completion criteria, deliverable confirmation, client acceptance and closure documentation. | Clear project completion and better engagement records. |
-
-**Recommended sequence:** Standardize processes and ownership first, consolidate information and tracking second, then introduce automation and AI.
+| 7 — Medium | Standardize Client Communication | Agree on reporting frequency, format and responsible owner at project kickoff. | More predictable client experience. |
+| 8 — Medium | Strengthen Time Entry and Billing | Define time-entry deadlines, approval responsibilities and reminders. | Fewer billing delays and less manual follow-up. |
+| 9 — Medium | Define Project Closure Standards | Introduce completion criteria, deliverable confirmation, client acceptance and closure documentation. | Clear project completion and better records. |
 
 ---
 
 ## 3.3 Automation and AI Opportunities
 
-Automation should handle predictable, rule-based activities. AI should be applied where interpretation, summarization, classification or drafting adds value. Human approval should remain in place for commercial decisions and client-facing commitments.
+The opportunities below are proposals. They depend on process validation, data quality and system capability checks.
 
-| Priority | Current Problem | Proposed Automation / AI Solution | Expected Impact | Key Assumptions |
+| Priority | Current Confirmed Problem | Proposed Solution | Expected Impact | Assumptions / Dependencies |
 |---|---|---|---|---|
-| 1 — High | Leads are inconsistently recorded in HubSpot. | **Automation:** Standardized lead intake with required fields, source tracking, ownership assignment and follow-up reminders. **AI:** Extract lead details from enquiries and suggest categorization. | More complete lead records and fewer missed follow-ups. | HubSpot supports the required workflow and integrations are available. |
-| 2 — High | Proposal preparation varies by consultant. | **AI-assisted drafting:** Generate proposal drafts from discovery notes using approved templates, service descriptions and pricing rules. Require consultant review before sending. | Faster proposal preparation and improved consistency. | Approved templates, pricing guidance and reliable discovery notes are available. |
-| 3 — High | Project setup requires multiple manual activities. | **Automation:** Trigger project creation using approved Asana templates, assign initial owners and create standardized shared folders after agreement approval. | Reduced setup time and fewer missed setup activities. | Agreement status can be reliably captured and connected to the workflow. |
-| 4 — Medium | Resource allocation depends on spreadsheets and individual judgment. | **Analytics and optional AI:** Create a capacity dashboard using availability, skills and current project commitments. AI may recommend resource matches for PM review. | Better resource visibility and more informed allocation. | Resource data is accurate and capacity rules are defined. |
-| 5 — High | Project updates are spread across multiple channels. | **Automation:** Send task-update reminders and flag overdue activities. **AI:** Summarize available project updates into draft internal progress reports. | Less manual chasing and improved project visibility. | Asana is adopted as the primary tracking system and updates are maintained consistently. |
-| 6 — Medium | Client reporting varies and requires manual preparation. | **AI-assisted reporting:** Generate draft weekly status reports from approved project data, highlighting completed work, upcoming tasks, blockers and risks. Require consultant review. | Reduced reporting effort and more consistent communication. | Project data is sufficiently complete and client requirements are documented. |
-| 7 — High | Late hourly time entries delay invoices. | **Automation:** Schedule time-entry reminders, identify missing entries and notify consultants and managers before billing deadlines. | Faster invoice preparation and fewer billing delays. | A time-tracking system is available and deadlines are defined. |
-| 8 — Medium | Project information is distributed across repositories. | **AI-assisted knowledge retrieval:** Enable natural-language search across approved project documentation, with responses linked to source documents. | Faster information retrieval and less time spent searching. | Documents are organized, permissions are respected and a governed repository is established. |
+| 1 — High | Some leads are not recorded in HubSpot. | **Automation:** Standardized intake, required fields, source tracking, ownership assignment and follow-up reminders. **AI:** Extract details from enquiries and suggest categorization. | More complete lead records and fewer missed follow-ups. | HubSpot supports the required workflow; integrations are available. |
+| 2 — High | Proposal preparation varies by consultant. | **AI-assisted drafting:** Generate proposal drafts from discovery notes using approved templates and service descriptions. Require consultant review. | Faster preparation and improved consistency. | Approved templates, pricing guidance and reliable discovery notes exist. |
+| 3 — High | Project setup requires manual activities. | **Automation:** Trigger project creation using approved Asana templates, assign initial owners and create standardized folders after agreement approval. | Reduced setup time and fewer missed activities. | Agreement status can be reliably captured and connected to the workflow. |
+| 4 — Medium | Resource capacity is tracked manually. | **Analytics / optional AI:** Build a capacity dashboard and recommend resource matches based on skills, availability and project commitments. PM retains decision authority. | Better resource visibility and allocation. | Resource data is accurate and capacity rules are defined. |
+| 5 — High | Project updates are distributed across several channels. | **Automation:** Send task-update reminders and flag overdue activities. **AI:** Summarize available updates into draft internal progress reports. | Less manual chasing and improved visibility. | Asana is adopted as the primary tracking system. |
+| 6 — Medium | Client reporting varies and requires manual preparation. | **AI-assisted reporting:** Generate draft reports from approved project data, highlighting completed work, upcoming tasks, blockers and risks. Require consultant approval. | Reduced reporting effort and more consistent communication. | Project data is complete and client requirements are documented. |
+| 7 — High | Late hourly time entries delay invoices. | **Automation:** Schedule reminders, identify missing entries and notify consultants and managers before billing deadlines. | Faster invoice preparation and fewer delays. | Time-tracking system and submission deadlines are established. |
+| 8 — Medium | Documents are distributed across repositories. | **AI-assisted retrieval:** Enable natural-language search across approved documents, with responses linked to source material. | Faster information retrieval. | Documents are organized and permissions are respected. |
 
-### Automation vs. AI: Recommended Application
+### Automation vs. AI
 
 | Use Case | Recommended Approach | Reason |
 |---|---|---|
 | Lead creation and assignment | Rule-based automation | Predictable workflow with defined conditions. |
-| Proposal drafting | AI + human review | Requires interpreting discovery notes and generating contextual content. |
+| Proposal drafting | AI + human review | Requires interpreting discovery notes and drafting contextual content. |
 | Project and folder creation | Rule-based automation | Repetitive activity with standardized steps. |
-| Resource allocation | Analytics + optional AI recommendations | Requires structured capacity data and human judgment. |
+| Resource allocation | Analytics + optional AI | Requires structured data and human judgment. |
 | Task reminders | Rule-based automation | Clear deadlines and notification rules. |
-| Status report preparation | AI + human review | Summarization and contextual communication add value. |
+| Status report preparation | AI + human review | Summarization adds value, but accuracy must be checked. |
 | Time-entry reminders | Rule-based automation | Predictable deadlines and exception handling. |
-| Document search | AI-assisted retrieval | Natural-language search can reduce time spent locating information. |
+| Document search | AI-assisted retrieval | Natural-language search can reduce search effort. |
 
 **Design principle:** Do not introduce AI where simple workflow automation is more reliable, cost-effective and easier to govern.
 
 ---
 
-## 3.4 Suggested Implementation Roadmap
+## 3.4 Proposed Implementation Roadmap
 
-A phased approach reduces implementation risk and avoids automating inconsistent processes.
-
-### Phase 1 — Standardize the Process
+### Phase 1 — Standardize
 
 - Finalize process stages, ownership and handoffs.
 - Standardize lead intake and proposal templates.
 - Define project readiness and closure checklists.
-- Establish Asana tracking and documentation standards.
+- Establish project tracking and documentation standards.
 
-**Outcome:** A consistent operating model with clearly defined responsibilities.
+**Expected outcome:** A consistent operating model with clear responsibilities.
 
-### Phase 2 — Automate Repetitive Activities
+### Phase 2 — Automate
 
 - Automate lead capture and follow-up reminders.
 - Automate project creation and folder setup.
 - Introduce task-update and time-entry reminders.
 - Build resource capacity and project visibility dashboards.
 
-**Outcome:** Reduced manual coordination and fewer repetitive administrative activities.
+**Expected outcome:** Reduced manual coordination and repetitive administrative work.
 
-### Phase 3 — Introduce AI Capabilities
+### Phase 3 — Introduce AI
 
 - AI-assisted proposal drafting.
 - AI-generated internal project summaries.
 - Draft client status reports with human approval.
 - Natural-language search across approved project documents.
 
-**Outcome:** Faster information processing and reduced time spent preparing routine content.
+**Expected outcome:** Faster information processing and reduced time spent preparing routine content.
 
 ### Phase 4 — Measure and Optimize
 
 - Monitor process adherence and automation performance.
 - Collect consultant and client feedback.
-- Identify recurring exceptions and workflow bottlenecks.
+- Identify recurring exceptions and bottlenecks.
 - Refine process rules and AI use cases.
 
-**Outcome:** Continuous improvement based on operational evidence.
+**Expected outcome:** Continuous improvement based on operational evidence.
 
 ---
 
 ## 3.5 Suggested Success Metrics
 
-The following KPIs can help measure whether the improvements deliver operational value. Baselines and targets should be established after collecting current performance data.
+These are proposed KPIs. No current baselines or targets were provided during discovery.
 
-| Area | Suggested KPI | What It Measures |
+| Area | Suggested KPI | Measurement Purpose |
 |---|---|---|
 | Lead Management | Percentage of leads recorded in HubSpot | Lead capture consistency. |
-| Sales Operations | Average proposal preparation time | Proposal process efficiency. |
-| Project Initiation | Percentage of projects ready before work starts | Project setup compliance. |
+| Sales Operations | Average proposal preparation time | Proposal efficiency. |
+| Project Initiation | Percentage of projects ready before work starts | Setup compliance. |
 | Resource Planning | Resource utilization and allocation conflicts | Capacity planning effectiveness. |
-| Project Delivery | Percentage of tasks updated on schedule | Project tracking discipline. |
+| Project Delivery | Percentage of tasks updated on schedule | Tracking discipline. |
 | Client Communication | Percentage of reports delivered as scheduled | Communication consistency. |
 | Billing | Average time between billing period end and invoice issuance | Billing efficiency. |
 | Administration | Hours spent on coordination and manual follow-ups | Reduction in administrative effort. |
 
-*No baseline values or performance targets were provided during discovery. These should be agreed with the Managing Partner and relevant process owners.*
+**Baseline and target setting:** Collect current performance data first. Agree measurable targets with the Managing Partner and relevant process owners before implementation.
 
 ---
 
-## 3.6 Key Risks and Implementation Considerations
+## 3.6 Implementation Risks and Considerations
 
-| Risk / Consideration | Recommended Mitigation |
+These are anticipated risks associated with the proposed future-state changes.
+
+| Risk | Recommended Mitigation |
 |---|---|
-| Data Quality | Establish required data fields and ownership before automating workflows. |
-| Process Adoption | Involve consultants, PMs and accounting in process design and implementation. |
-| System Integration | Validate integration capabilities and data ownership before selecting automation solutions. |
-| AI Accuracy | Require human review of AI-generated proposals, summaries and client reports. |
-| Confidentiality | Apply access controls and approved data-handling policies to client documents. |
-| Change Management | Provide clear process guidance, training and a feedback mechanism. |
-| Automation Exceptions | Define escalation paths and manual fallback procedures for urgent or unusual engagements. |
+| Incomplete or inaccurate data | Establish required data fields and clear data ownership. |
+| Low process adoption | Involve consultants, PMs and accounting in process design and implementation. |
+| System integration limitations | Validate integration capabilities before selecting automation solutions. |
+| AI-generated errors | Require human review of proposals, summaries and client reports. |
+| Client confidentiality | Apply access controls and approved data-handling policies. |
+| Change resistance | Provide process guidance, training and a feedback mechanism. |
+| Automation exceptions | Define escalation paths and manual fallback procedures. |
 
 ---
 
-# Overall Conclusion and Recommendation
+# Overall Conclusion
 
-The firm's biggest opportunity is to move from an individually managed delivery model to a standardized, system-driven operating model.
+The discovery confirms that the firm has an established client engagement lifecycle but relies on individual working practices and multiple systems to execute it.
 
-The discovery indicates that inconsistent practices, fragmented information, manual resource planning and billing follow-ups are consuming time that could otherwise be spent delivering client value.
+The most important opportunity is to transition toward a standardized, system-driven operating model.
 
-The recommended transformation sequence is:
+### Recommended Transformation Sequence
 
-1. **Standardize:** Establish clear process stages, ownership, templates and operating rules.
+1. **Standardize:** Define process stages, ownership, templates and operating rules.
 2. **Centralize:** Improve data consistency and establish reliable systems of record.
-3. **Automate:** Remove repetitive coordination, reminders and administrative work.
+3. **Automate:** Reduce repetitive coordination, reminders and administrative work.
 4. **Apply AI:** Use AI selectively for drafting, summarization, recommendations and knowledge retrieval.
 5. **Measure:** Track operational KPIs and continuously improve the workflow.
 
-The objective should not simply be to introduce more technology. It should be to reduce coordination overhead, improve delivery consistency, strengthen operational visibility and allow consultants to spend more time creating value for clients.
+The objective is not simply to introduce more technology. It is to reduce coordination overhead, improve delivery consistency, strengthen operational visibility and allow consultants to spend more time creating value for clients.
 
----
+### Final Evidence Disclaimer
 
-**Assessment Note:** This document represents an initial As-Is analysis based on the discovery conversation with Michael Reynolds. Recommendations are proposed opportunities, not confirmed business requirements. Process ownership, business rules, system capabilities and performance baselines should be validated with the relevant stakeholders before implementation.
+This document is an initial As-Is analysis based on the discovery conversation with Michael Reynolds.
+
+- Current-state activities and variations are identified as confirmed only where explicitly described.
+- Working assumptions are listed separately and require stakeholder validation.
+- Unknown process rules and ownership are identified as discovery gaps.
+- Improvement recommendations and AI opportunities describe a proposed future state, not existing firm capabilities or approved implementation decisions.
+
+Further stakeholder discovery is required before this document can be treated as a finalized operating procedure or implementation specification.
